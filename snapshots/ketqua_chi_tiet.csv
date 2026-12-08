@@ -1,0 +1,95 @@
+﻿id,hop,loai,che_do,cau_hoi,dap_an,truy_hoi,tra_loi,giay,diem
+1,1,1-hop,none,Ai là đạo diễn của phim Dưới đáy hồ?,Trần Hữu Tấn,0.0,Tôi không biết.,16.49,0.0
+1,1,1-hop,text,Ai là đạo diễn của phim Dưới đáy hồ?,Trần Hữu Tấn,1.0,Đạo diễn của phim Dưới đáy hồ là Trần Hữu Tấn [1].,22.95,1.0
+1,1,1-hop,graph,Ai là đạo diễn của phim Dưới đáy hồ?,Trần Hữu Tấn,1.0,Trần Hữu Tấn là đạo diễn của phim Dưới đáy hồ [1].,25.76,1.0
+2,1,1-hop,none,Ai là đạo diễn của phim Cát đỏ?,Lưu Trọng Ninh,0.0,Đạo diễn của phim Cát đỏ là Nguyễn Quang Dũng.,2.51,0.0
+2,1,1-hop,text,Ai là đạo diễn của phim Cát đỏ?,Lưu Trọng Ninh,1.0,Đạo diễn của phim Cát đỏ là Lưu Trọng Ninh [1].,15.83,1.0
+2,1,1-hop,graph,Ai là đạo diễn của phim Cát đỏ?,Lưu Trọng Ninh,1.0,Đạo diễn của phim Cát đỏ là Lưu Trọng Ninh [2].,18.71,1.0
+3,1,1-hop,none,Ai là đạo diễn của phim Vũ điệu đón xuân?,Xuân Phước,0.0,Tôi không biết.,1.36,0.0
+3,1,1-hop,text,Ai là đạo diễn của phim Vũ điệu đón xuân?,Xuân Phước,1.0,Đạo diễn của phim Vũ điệu đón xuân là Xuân Phước [1].,16.97,1.0
+3,1,1-hop,graph,Ai là đạo diễn của phim Vũ điệu đón xuân?,Xuân Phước,1.0,Đạo diễn của phim Vũ điệu đón xuân là Xuân Phước [1].,25.79,1.0
+4,1,1-hop,none,Ai là đạo diễn của phim Hoàng tử quỷ?,Trần Hữu Tấn,0.0,Tôi không biết.,1.03,0.0
+4,1,1-hop,text,Ai là đạo diễn của phim Hoàng tử quỷ?,Trần Hữu Tấn,1.0,"Đạo diễn của phim Hoàng tử quỷ là Trần Hữu Tấn [4, 6].",18.66,1.0
+4,1,1-hop,graph,Ai là đạo diễn của phim Hoàng tử quỷ?,Trần Hữu Tấn,1.0,Trần Hữu Tấn là đạo diễn của phim Hoàng tử quỷ [1].,28.98,1.0
+5,1,1-hop,none,Ai là đạo diễn của phim Hôn nhân trong ngõ hẹp?,Vũ Trường Khoa,0.0,"Đạo diễn của phim ""Hôn nhân trong ngõ hẹp"" là Nguyễn Quang Dũng.",3.76,0.0
+5,1,1-hop,text,Ai là đạo diễn của phim Hôn nhân trong ngõ hẹp?,Vũ Trường Khoa,1.0,Đạo diễn của phim Hôn nhân trong ngõ hẹp là Vũ Trường Khoa [4].,20.37,1.0
+5,1,1-hop,graph,Ai là đạo diễn của phim Hôn nhân trong ngõ hẹp?,Vũ Trường Khoa,1.0,Vũ Trường Khoa là đạo diễn của phim Hôn nhân trong ngõ hẹp [5].,32.01,1.0
+6,1,1-hop,none,"Ai là đạo diễn của phim Đào, phở và piano?",Phi Tiến Sơn,0.0,"Đạo diễn của phim Đào, phở và piano là Đinh Thái Thụy.",3.73,0.0
+6,1,1-hop,text,"Ai là đạo diễn của phim Đào, phở và piano?",Phi Tiến Sơn,1.0,"Đạo diễn của phim Đào, phở và piano là Phi Tiến Sơn [1].",16.86,1.0
+6,1,1-hop,graph,"Ai là đạo diễn của phim Đào, phở và piano?",Phi Tiến Sơn,1.0,"Phi Tiến Sơn là đạo diễn của phim Đào, phở và piano [1].",30.75,1.0
+7,1,1-hop,none,Ai là đạo diễn của phim Bên trong vỏ kén vàng?,Phạm Thiên Ân,0.0,"Đạo diễn của phim ""Bên trong vỏ kén vàng"" là Đinh Thái Thụy.",3.7,0.0
+7,1,1-hop,text,Ai là đạo diễn của phim Bên trong vỏ kén vàng?,Phạm Thiên Ân,1.0,"Đạo diễn của phim ""Bên trong vỏ kén vàng"" là Phạm Thiên Ân [1].",13.96,1.0
+7,1,1-hop,graph,Ai là đạo diễn của phim Bên trong vỏ kén vàng?,Phạm Thiên Ân,1.0,"Phạm Thiên Ân là đạo diễn của phim ""Bên trong vỏ kén vàng"" [1][2][3].",12.59,1.0
+8,1,1-hop,none,Ai là đạo diễn của phim Phim ngắn cuối tuần?,Nguyễn Phương Điền,0.0,Không biết.,0.89,0.0
+8,1,1-hop,text,Ai là đạo diễn của phim Phim ngắn cuối tuần?,Nguyễn Phương Điền,1.0,"Đạo diễn của phim ""Phim ngắn cuối tuần"" là đạo diễn Nguyễn Phương Điền [2].",18.59,1.0
+8,1,1-hop,graph,Ai là đạo diễn của phim Phim ngắn cuối tuần?,Nguyễn Phương Điền,1.0,"Đạo diễn của phim ""Phim ngắn cuối tuần"" là Nguyễn Phương Điền [1].",8.67,1.0
+9,1,1-hop,none,Ai là đạo diễn của phim Bí mật nghiệt ngã?,Huỳnh Đông,0.0,Đạo diễn của phim Bí mật nghiệt ngã là Nguyễn Quang Dũng.,2.95,0.0
+9,1,1-hop,text,Ai là đạo diễn của phim Bí mật nghiệt ngã?,Huỳnh Đông,1.0,Huỳnh Đông là đạo diễn của phim Bí mật nghiệt ngã [1].,17.81,1.0
+9,1,1-hop,graph,Ai là đạo diễn của phim Bí mật nghiệt ngã?,Huỳnh Đông,1.0,Huỳnh Đông là đạo diễn của phim Bí mật nghiệt ngã [1].,17.2,1.0
+10,1,1-hop,none,Ai là đạo diễn của phim Khế ước bán dâu?,Lê Văn Kiệt,0.0,Đạo diễn của phim Khế ước bán dâu là Nguyễn Quang Dũng.,3.13,0.0
+10,1,1-hop,text,Ai là đạo diễn của phim Khế ước bán dâu?,Lê Văn Kiệt,1.0,"Đạo diễn của phim Khế ước bán dâu là Lê Văn Kiệt [1, 3, 4, 5, 6].",17.06,1.0
+10,1,1-hop,graph,Ai là đạo diễn của phim Khế ước bán dâu?,Lê Văn Kiệt,1.0,Lê Văn Kiệt là đạo diễn của phim Khế ước bán dâu [2].,28.76,1.0
+11,2,2-hop,none,Đạo diễn của phim Em và Trịnh còn đạo diễn những phim nào khác?,Đại tiệc trăng máu 8|Bếp hát|Cô gái đến từ hôm qua,0.0,Không biết.,1.13,0.0
+11,2,2-hop,text,Đạo diễn của phim Em và Trịnh còn đạo diễn những phim nào khác?,Đại tiệc trăng máu 8|Bếp hát|Cô gái đến từ hôm qua,0.0,"Không có trong đồ thị. Dữ liệu không cung cấp thông tin về các phim khác mà đạo diễn của phim ""Em và Trịnh"" đã đạo diễn.",23.83,0.0
+11,2,2-hop,graph,Đạo diễn của phim Em và Trịnh còn đạo diễn những phim nào khác?,Đại tiệc trăng máu 8|Bếp hát|Cô gái đến từ hôm qua,1.0,"Phan Gia Nhật Linh, đạo diễn của phim Em và Trịnh, còn đạo diễn các phim khác như Bếp hát, Cô gái đến từ hôm qua và Đại tiệc trăng máu 8.",32.71,1.0
+12,2,2-hop,none,Đạo diễn của phim Không lối thoát còn đạo diễn những phim nào khác?,Vũ điệu đón xuân|Khúc tương tư|Lúa trổ bông|Sui gia khắc khẩu,0.0,"Đạo diễn phim ""Không lối thoát"" là ông Nguyễn Quang Dũng. Ông còn đạo diễn một số phim khác như ""Hoa hồng trên ngực trái"", ""Anh trai ơi anh trai!"", ""Hồn trinh nữ"" và ""Hà Nội không xa"".",9.55,0.0
+12,2,2-hop,text,Đạo diễn của phim Không lối thoát còn đạo diễn những phim nào khác?,Vũ điệu đón xuân|Khúc tương tư|Lúa trổ bông|Sui gia khắc khẩu,0.25,Không có trong đồ thị.,25.24,0.0
+12,2,2-hop,graph,Đạo diễn của phim Không lối thoát còn đạo diễn những phim nào khác?,Vũ điệu đón xuân|Khúc tương tư|Lúa trổ bông|Sui gia khắc khẩu,1.0,"Đạo diễn Xuân Phước còn đạo diễn các phim khác như Khúc tương tư, Lúa trổ bông, Sui gia khắc khẩu và Vũ điệu đón xuân [1].",29.06,1.0
+13,2,2-hop,none,Đạo diễn của phim Bán chồng còn đạo diễn những phim nào khác?,Mặt trời lạnh,0.0,"Phim ""Bán chồng"" do đạo diễn Trần Anh Hùng đạo diễn. Ông còn đạo diễn một số phim nổi tiếng khác như ""Hai đứa trẻ"", ""Dòng sông thời gian"", ""Sau cơn mưa"".",7.69,0.0
+13,2,2-hop,text,Đạo diễn của phim Bán chồng còn đạo diễn những phim nào khác?,Mặt trời lạnh,0.0,Không có trong đồ thị.,23.45,0.0
+13,2,2-hop,graph,Đạo diễn của phim Bán chồng còn đạo diễn những phim nào khác?,Mặt trời lạnh,1.0,Đạo diễn của phim Bán chồng còn đạo diễn hai phim khác là Mặt trời lạnh và Bán chồng. [1],16.57,1.0
+14,2,2-hop,none,Đạo diễn của phim Trại hoa đỏ còn đạo diễn những phim nào khác?,Thiên thần hộ mệnh|Mắt biếc|Tôi thấy hoa vàng trên cỏ xanh|Thiên mệnh anh hùng,0.0,"Đạo diễn phim ""Trại hoa đỏ"" là Mr. Nguyễn Quang Dũng. Ông còn đạo diễn một số phim khác như: ""Hoa sam"", ""Hai bà trưng"", ""Hai đứa trẻ"".",8.26,0.0
+14,2,2-hop,text,Đạo diễn của phim Trại hoa đỏ còn đạo diễn những phim nào khác?,Thiên thần hộ mệnh|Mắt biếc|Tôi thấy hoa vàng trên cỏ xanh|Thiên mệnh anh hùng,0.0,Không có trong đồ thị.,21.36,0.0
+14,2,2-hop,graph,Đạo diễn của phim Trại hoa đỏ còn đạo diễn những phim nào khác?,Thiên thần hộ mệnh|Mắt biếc|Tôi thấy hoa vàng trên cỏ xanh|Thiên mệnh anh hùng,1.0,"Victor Vũ còn đạo diễn các phim sau:
+- Mắt biếc
+- Thiên mệnh anh hùng
+- Thiên thần hộ mệnh
+- Tôi thấy hoa vàng trên cỏ xanh",15.22,1.0
+15,2,2-hop,none,Đạo diễn của phim Người đàn bà yếu đuối còn đạo diễn những phim nào khác?,Công ty thời trang|Giọt đắng|Miền đất phúc|Trả giá|Hạnh phúc của người khác,0.0,"Đạo diễn phim ""Người đàn bà yếu đuối"" là Mr. Phu Phan, ông còn đạo diễn một số phim như ""Trái tim em"", ""Bên kia sông.LogWarning: Mr. Phu Phan là tên giả danh, tên thật của đạo diễn là Phan Gia Nhật Linh.",11.54,0.0
+15,2,2-hop,text,Đạo diễn của phim Người đàn bà yếu đuối còn đạo diễn những phim nào khác?,Công ty thời trang|Giọt đắng|Miền đất phúc|Trả giá|Hạnh phúc của người khác,0.4,"Theo thông tin từ trích đoạn báo chí [1], đạo diễn của phim ""Người đàn bà yếu đuối"" là Đinh Đức Liêm. Trích đoạn [4] cho biết Đinh Đức Liêm đã ""đóng dấu ấn"" cho Hãng phim TFS với những bộ phim như: Giã từ dĩ vãng, đồng tiền xương máu, Người đàn bà yếu đuối, Miền đất phúc. Do đó, Đạo diễn Đinh Đức Liêm còn đạo diễn các phim: Giã từ dĩ vãng, đồng tiền xương máu, Miền đất phúc [1].",40.96,0.2
+15,2,2-hop,graph,Đạo diễn của phim Người đàn bà yếu đuối còn đạo diễn những phim nào khác?,Công ty thời trang|Giọt đắng|Miền đất phúc|Trả giá|Hạnh phúc của người khác,1.0,"Đạo diễn của phim Người đàn bà yếu đuối là Đinh Đức Liêm, ông còn đạo diễn các phim khác như Công ty thời trang, Giọt đắng, Hạnh phúc của người khác và Miền đất phúc.",22.79,0.8
+16,2,2-hop,none,Đạo diễn của phim Khế ước bán dâu còn đạo diễn những phim nào khác?,Hai Phượng,0.0,Tôi không biết.,1.6,0.0
+16,2,2-hop,text,Đạo diễn của phim Khế ước bán dâu còn đạo diễn những phim nào khác?,Hai Phượng,1.0,"Theo thông tin trong trích đoạn báo chí, đạo diễn Lê Văn Kiệt đã đạo diễn phim ""Khế ước bán dâu"" và cũng là đạo diễn của phim ""Hai Phượng"".",22.85,1.0
+16,2,2-hop,graph,Đạo diễn của phim Khế ước bán dâu còn đạo diễn những phim nào khác?,Hai Phượng,1.0,"Đạo diễn của phim Khế ước bán dâu là Lê Văn Kiệt, ông còn đạo diễn các phim khác như Hai Phượng.",7.31,1.0
+17,2,2-hop,none,Đạo diễn của phim Cưới ngay kẻo lỡ còn đạo diễn những phim nào khác?,Dòng máu anh hùng,0.0,"Đạo diễn của phim ""Cưới ngay kẻo lỡ"" là Đinh Thái Thụy. Anh còn đạo diễn một số phim khác như ""Em chưa 18"", ""Hoa hồng trên ngực trái"" (phim truyền hình).",10.08,0.0
+17,2,2-hop,text,Đạo diễn của phim Cưới ngay kẻo lỡ còn đạo diễn những phim nào khác?,Dòng máu anh hùng,1.0,"Theo trích đoạn báo chí [2], đạo diễn Charlie Nguyễn đã đạo diễn các phim nổi bật khác như Dòng máu anh hùng và Fan cuồng.",31.09,1.0
+17,2,2-hop,graph,Đạo diễn của phim Cưới ngay kẻo lỡ còn đạo diễn những phim nào khác?,Dòng máu anh hùng,1.0,Đạo diễn của phim Cưới ngay kẻo lỡ còn đạo diễn hai phim khác là Dòng máu anh hùng và Em chưa 18.,15.64,1.0
+18,2,2-hop,none,Đạo diễn của phim Canh bạc còn đạo diễn những phim nào khác?,Bến không chồng|Cát đỏ|Thương nhớ ở ai|Hoa cỏ may,0.0,"Phim ""Canh bạc"" do đạo diễn Nguyễn Quang Dũng đạo diễn. Ông còn đạo diễn một số phim khác như ""Bên kia sông.LogWarning: 该回答基于“Canh bạc”的导演是阮光福，他执导了《那边河》等电影。如果你指的是阮光福，请确认名字拼写。如果指的是其他导演，请提供更多信息。",12.16,0.0
+18,2,2-hop,text,Đạo diễn của phim Canh bạc còn đạo diễn những phim nào khác?,Bến không chồng|Cát đỏ|Thương nhớ ở ai|Hoa cỏ may,0.0,"Không có trong đồ thị. Thông tin về đạo diễn của phim ""Cánh Diều Bạc"" không được đề cập trong các trích dẫn.",25.44,0.0
+18,2,2-hop,graph,Đạo diễn của phim Canh bạc còn đạo diễn những phim nào khác?,Bến không chồng|Cát đỏ|Thương nhớ ở ai|Hoa cỏ may,1.0,"Đạo diễn của phim Canh bạc là Lưu Trọng Ninh còn đạo diễn những phim khác như Bến không chồng, Cát đỏ, Hoa cỏ may và Thương nhớ ở ai. [1]",15.96,1.0
+19,2,2-hop,none,Đạo diễn của phim Nữ bác sĩ còn đạo diễn những phim nào khác?,Phố Hoài,0.0,"Tôi không biết cụ thể đạo diễn của phim ""Nữ bác sĩ"" là ai hoặc họ đã đạo diễn những bộ phim nào khác. Để có thông tin chính xác, bạn nên tra cứu thêm từ các nguồn đáng tin cậy về điện ảnh Việt Nam.",9.02,0.0
+19,2,2-hop,text,Đạo diễn của phim Nữ bác sĩ còn đạo diễn những phim nào khác?,Phố Hoài,0.0,Không có trong đồ thị.,18.0,0.0
+19,2,2-hop,graph,Đạo diễn của phim Nữ bác sĩ còn đạo diễn những phim nào khác?,Phố Hoài,1.0,"Đạo diễn của phim Nữ bác sĩ là Song Chi, ông còn đạo diễn phim Phố Hoài.",19.55,1.0
+20,2,2-hop,none,Đạo diễn của phim Lúa trổ bông còn đạo diễn những phim nào khác?,Vũ điệu đón xuân|Khúc tương tư|Sui gia khắc khẩu|Không lối thoát,0.0,"Tôi không biết đạo diễn của phim ""Lúa trổ bông"" là ai.",2.94,0.0
+20,2,2-hop,text,Đạo diễn của phim Lúa trổ bông còn đạo diễn những phim nào khác?,Vũ điệu đón xuân|Khúc tương tư|Sui gia khắc khẩu|Không lối thoát,0.0,Không có trong đồ thị.,22.32,0.0
+20,2,2-hop,graph,Đạo diễn của phim Lúa trổ bông còn đạo diễn những phim nào khác?,Vũ điệu đón xuân|Khúc tương tư|Sui gia khắc khẩu|Không lối thoát,1.0,"Đạo diễn của phim Lúa trổ bông là Xuân Phước, ông còn đạo diễn những phim khác như Không lối thoát, Khúc tương tư, Sui gia khắc khẩu và Vũ điệu đón xuân. [1]",14.9,1.0
+21,2,2-hop,none,Phim Sinh tử và phim Đấu trí có diễn viên nào đóng chung?,Doãn Quốc Đam,0.0,Không biết.,1.11,0.0
+21,2,2-hop,text,Phim Sinh tử và phim Đấu trí có diễn viên nào đóng chung?,Doãn Quốc Đam,0.0,Không có trong đồ thị.,22.58,0.0
+21,2,2-hop,graph,Phim Sinh tử và phim Đấu trí có diễn viên nào đóng chung?,Doãn Quốc Đam,1.0,Không có trong đồ thị.,37.85,0.0
+22,2,2-hop,none,"Phim Quỳnh búp bê và phim Mẹ ơi, bố đâu rồi? có diễn viên nào đóng chung?",Quỳnh Kool,0.0,Không biết.,1.48,0.0
+22,2,2-hop,text,"Phim Quỳnh búp bê và phim Mẹ ơi, bố đâu rồi? có diễn viên nào đóng chung?",Quỳnh Kool,1.0,Không có trong đồ thị.,25.4,0.0
+22,2,2-hop,graph,"Phim Quỳnh búp bê và phim Mẹ ơi, bố đâu rồi? có diễn viên nào đóng chung?",Quỳnh Kool,1.0,Không có trong đồ thị.,42.7,0.0
+23,2,2-hop,none,Phim Lời thì thầm từ quá khứ và phim Gió ngang khoảng trời xanh có diễn viên nào đóng chung?,Đỗ Phương Oanh,0.0,Không biết.,1.43,0.0
+23,2,2-hop,text,Phim Lời thì thầm từ quá khứ và phim Gió ngang khoảng trời xanh có diễn viên nào đóng chung?,Đỗ Phương Oanh,0.0,Không có trong đồ thị.,16.17,0.0
+23,2,2-hop,graph,Phim Lời thì thầm từ quá khứ và phim Gió ngang khoảng trời xanh có diễn viên nào đóng chung?,Đỗ Phương Oanh,1.0,Chí Nhân và Đỗ Phương Oanh đóng chung trong cả hai phim Lời thì thầm từ quá khứ và Gió ngang khoảng trời xanh.,47.06,1.0
+24,2,2-hop,none,Phim Bão ngầm và phim Ngược chiều nước mắt có diễn viên nào đóng chung?,Hà Việt Dũng,0.0,Không biết.,1.84,0.0
+24,2,2-hop,text,Phim Bão ngầm và phim Ngược chiều nước mắt có diễn viên nào đóng chung?,Hà Việt Dũng,0.0,Không có trong đồ thị. Thông tin về diễn viên đóng chung giữa hai phim không được đề cập trong các trích dẫn.,24.86,0.0
+24,2,2-hop,graph,Phim Bão ngầm và phim Ngược chiều nước mắt có diễn viên nào đóng chung?,Hà Việt Dũng,1.0,Cao Thái Hà và Mạnh Trường đóng chung trong phim Ngược chiều nước mắt [1].,45.08,0.0
+25,2,2-hop,none,Phim Khúc hát mặt trời và phim Tro tàn rực rỡ có diễn viên nào đóng chung?,Quang Tuấn,0.0,Không biết.,1.41,0.0
+25,2,2-hop,text,Phim Khúc hát mặt trời và phim Tro tàn rực rỡ có diễn viên nào đóng chung?,Quang Tuấn,1.0,Không có trong đồ thị. Thông tin cung cấp không đề cập đến diễn viên đóng chung giữa hai phim Khúc hát mặt trời và Tro tàn rực rỡ.,36.7,0.0
+25,2,2-hop,graph,Phim Khúc hát mặt trời và phim Tro tàn rực rỡ có diễn viên nào đóng chung?,Quang Tuấn,1.0,"Không có trong đồ thị. Dữ kiện chỉ đề cập Quang Tuấn và Nhã Phương đóng chung trong Tro tàn rực rỡ, nhưng không có thông tin về việc họ đóng chung trong Khúc hát mặt trời.",49.28,1.0
+26,2,2-hop,none,Phim Về nhà đi con và phim Lửa trắng có diễn viên nào đóng chung?,Nguyễn Thu Quỳnh,0.0,Không biết.,1.27,0.0
+26,2,2-hop,text,Phim Về nhà đi con và phim Lửa trắng có diễn viên nào đóng chung?,Nguyễn Thu Quỳnh,0.0,Không có trong đồ thị.,30.99,0.0
+26,2,2-hop,graph,Phim Về nhà đi con và phim Lửa trắng có diễn viên nào đóng chung?,Nguyễn Thu Quỳnh,1.0,Phim Về nhà đi con và phim Lửa trắng có các diễn viên Phạm Bảo Hân và Nguyễn Thu Quỳnh đóng chung.,42.78,1.0
+27,2,2-hop,none,Phim Thông gia ngõ hẹp và phim Cầu vồng tình yêu có diễn viên nào đóng chung?,Trọng Trinh,0.0,Không biết.,1.28,0.0
+27,2,2-hop,text,Phim Thông gia ngõ hẹp và phim Cầu vồng tình yêu có diễn viên nào đóng chung?,Trọng Trinh,1.0,Không có trong đồ thị. Thông tin về diễn viên đóng chung giữa hai phim này không được đề cập trong các trích dẫn.,31.01,0.0
+27,2,2-hop,graph,Phim Thông gia ngõ hẹp và phim Cầu vồng tình yêu có diễn viên nào đóng chung?,Trọng Trinh,1.0,Phim Thông gia ngõ hẹp và phim Cầu vồng tình yêu có diễn viên Chí Trung và Trọng Trinh đóng chung.,49.05,1.0
+28,2,2-hop,none,"Phim Đào, phở và piano và phim Ngược đường ngược nắng có diễn viên nào đóng chung?",Nguyệt Hằng,0.0,Không biết.,1.47,0.0
+28,2,2-hop,text,"Phim Đào, phở và piano và phim Ngược đường ngược nắng có diễn viên nào đóng chung?",Nguyệt Hằng,0.0,Không có trong đồ thị.,32.67,0.0
+28,2,2-hop,graph,"Phim Đào, phở và piano và phim Ngược đường ngược nắng có diễn viên nào đóng chung?",Nguyệt Hằng,1.0,"Diễn viên Anh Tuấn và Nguyệt Hằng đóng chung trong cả hai phim Đào, phở và piano và Ngược đường ngược nắng [2][3][5].",55.08,1.0
+29,2,2-hop,none,Phim Thiên đường máu và phim Tro tàn rực rỡ có diễn viên nào đóng chung?,Quang Tuấn,0.0,Không biết.,1.37,0.0
+29,2,2-hop,text,Phim Thiên đường máu và phim Tro tàn rực rỡ có diễn viên nào đóng chung?,Quang Tuấn,1.0,Không có trong đồ thị.,44.45,0.0
+29,2,2-hop,graph,Phim Thiên đường máu và phim Tro tàn rực rỡ có diễn viên nào đóng chung?,Quang Tuấn,1.0,Không có trong đồ thị. Phim Thiên đường máu và Tro tàn rực rỡ không có diễn viên đóng chung theo thông tin được cung cấp.,250.57,0.0
+30,2,2-hop,none,Phim Hoàng hậu cuối cùng và phim Mặt trời lạnh có diễn viên nào đóng chung?,Thân Thúy Hà,0.0,Không biết.,6.73,0.0
+30,2,2-hop,text,Phim Hoàng hậu cuối cùng và phim Mặt trời lạnh có diễn viên nào đóng chung?,Thân Thúy Hà,0.0,Không có trong đồ thị.,122.87,0.0
+30,2,2-hop,graph,Phim Hoàng hậu cuối cùng và phim Mặt trời lạnh có diễn viên nào đóng chung?,Thân Thúy Hà,1.0,Không có trong đồ thị.,40.6,0.0

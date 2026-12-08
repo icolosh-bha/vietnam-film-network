@@ -1,0 +1,31 @@
+﻿id,loai,hop,cau_hoi,dap_an
+1,1-hop,1,Ai là đạo diễn của phim Dưới đáy hồ?,Trần Hữu Tấn
+2,1-hop,1,Ai là đạo diễn của phim Cát đỏ?,Lưu Trọng Ninh
+3,1-hop,1,Ai là đạo diễn của phim Vũ điệu đón xuân?,Xuân Phước
+4,1-hop,1,Ai là đạo diễn của phim Hoàng tử quỷ?,Trần Hữu Tấn
+5,1-hop,1,Ai là đạo diễn của phim Hôn nhân trong ngõ hẹp?,Vũ Trường Khoa
+6,1-hop,1,"Ai là đạo diễn của phim Đào, phở và piano?",Phi Tiến Sơn
+7,1-hop,1,Ai là đạo diễn của phim Bên trong vỏ kén vàng?,Phạm Thiên Ân
+8,1-hop,1,Ai là đạo diễn của phim Phim ngắn cuối tuần?,Nguyễn Phương Điền
+9,1-hop,1,Ai là đạo diễn của phim Bí mật nghiệt ngã?,Huỳnh Đông
+10,1-hop,1,Ai là đạo diễn của phim Khế ước bán dâu?,Lê Văn Kiệt
+11,2-hop,2,Đạo diễn của phim Em và Trịnh còn đạo diễn những phim nào khác?,Đại tiệc trăng máu 8|Bếp hát|Cô gái đến từ hôm qua
+12,2-hop,2,Đạo diễn của phim Không lối thoát còn đạo diễn những phim nào khác?,Vũ điệu đón xuân|Khúc tương tư|Lúa trổ bông|Sui gia khắc khẩu
+13,2-hop,2,Đạo diễn của phim Bán chồng còn đạo diễn những phim nào khác?,Mặt trời lạnh
+14,2-hop,2,Đạo diễn của phim Trại hoa đỏ còn đạo diễn những phim nào khác?,Thiên thần hộ mệnh|Mắt biếc|Tôi thấy hoa vàng trên cỏ xanh|Thiên mệnh anh hùng
+15,2-hop,2,Đạo diễn của phim Người đàn bà yếu đuối còn đạo diễn những phim nào khác?,Công ty thời trang|Giọt đắng|Miền đất phúc|Trả giá|Hạnh phúc của người khác
+16,2-hop,2,Đạo diễn của phim Khế ước bán dâu còn đạo diễn những phim nào khác?,Hai Phượng
+17,2-hop,2,Đạo diễn của phim Cưới ngay kẻo lỡ còn đạo diễn những phim nào khác?,Dòng máu anh hùng
+18,2-hop,2,Đạo diễn của phim Canh bạc còn đạo diễn những phim nào khác?,Bến không chồng|Cát đỏ|Thương nhớ ở ai|Hoa cỏ may
+19,2-hop,2,Đạo diễn của phim Nữ bác sĩ còn đạo diễn những phim nào khác?,Phố Hoài
+20,2-hop,2,Đạo diễn của phim Lúa trổ bông còn đạo diễn những phim nào khác?,Vũ điệu đón xuân|Khúc tương tư|Sui gia khắc khẩu|Không lối thoát
+21,2-hop,2,Phim Sinh tử và phim Đấu trí có diễn viên nào đóng chung?,Doãn Quốc Đam
+22,2-hop,2,"Phim Quỳnh búp bê và phim Mẹ ơi, bố đâu rồi? có diễn viên nào đóng chung?",Quỳnh Kool
+23,2-hop,2,Phim Lời thì thầm từ quá khứ và phim Gió ngang khoảng trời xanh có diễn viên nào đóng chung?,Đỗ Phương Oanh
+24,2-hop,2,Phim Bão ngầm và phim Ngược chiều nước mắt có diễn viên nào đóng chung?,Hà Việt Dũng
+25,2-hop,2,Phim Khúc hát mặt trời và phim Tro tàn rực rỡ có diễn viên nào đóng chung?,Quang Tuấn
+26,2-hop,2,Phim Về nhà đi con và phim Lửa trắng có diễn viên nào đóng chung?,Nguyễn Thu Quỳnh
+27,2-hop,2,Phim Thông gia ngõ hẹp và phim Cầu vồng tình yêu có diễn viên nào đóng chung?,Trọng Trinh
+28,2-hop,2,"Phim Đào, phở và piano và phim Ngược đường ngược nắng có diễn viên nào đóng chung?",Nguyệt Hằng
+29,2-hop,2,Phim Thiên đường máu và phim Tro tàn rực rỡ có diễn viên nào đóng chung?,Quang Tuấn
+30,2-hop,2,Phim Hoàng hậu cuối cùng và phim Mặt trời lạnh có diễn viên nào đóng chung?,Thân Thúy Hà

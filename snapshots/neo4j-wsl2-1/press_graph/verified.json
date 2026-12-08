@@ -1,0 +1,79 @@
+{
+  "nodes": 4847,
+  "edges": 21596,
+  "relations": {
+    "DISTRIBUTED": 3,
+    "PRODUCED": 45,
+    "DIRECTED": 486,
+    "WROTE": 108,
+    "CO_CAST": 1187,
+    "ACTED_IN": 849,
+    "SCREEN_PARTNER": 1,
+    "DIRECTED_ACTOR": 854,
+    "DIRECTOR_PRODUCER": 36,
+    "DIRECTOR_CINEMATOGRAPHER": 30,
+    "SHOT": 29,
+    "DIRECTOR_WRITER": 111,
+    "EDITED": 1,
+    "COMPOSED": 1,
+    "MENTIONS_PERSON": 8810,
+    "MENTIONS_FILM": 2954,
+    "MENTIONS_ORGANIZATION": 1068,
+    "IDENTIFIES_PRODUCER": 75,
+    "IDENTIFIES_MUSICIAN": 42,
+    "IDENTIFIES_DIRECTOR": 1214,
+    "IDENTIFIES_ACTOR": 805,
+    "IDENTIFIES_SCREENWRITER": 84,
+    "IDENTIFIES_CINEMATOGRAPHER": 21,
+    "PUBLISHED": 2782
+  },
+  "kinds": {
+    "Article": 2782,
+    "Film": 628,
+    "Organization": 99,
+    "Outlet": 10,
+    "Person": 1328
+  },
+  "directors": [
+    {
+      "director": "Vũ Trường Khoa",
+      "actors": 42
+    },
+    {
+      "director": "Nguyễn Danh Dũng",
+      "actors": 28
+    },
+    {
+      "director": "Bùi Quốc Việt",
+      "actors": 23
+    },
+    {
+      "director": "Nguyễn Đức Hiếu",
+      "actors": 21
+    },
+    {
+      "director": "Trần Hữu Tấn",
+      "actors": 21
+    },
+    {
+      "director": "Bùi Tiến Huy",
+      "actors": 20
+    },
+    {
+      "director": "Nguyễn Dương",
+      "actors": 16
+    },
+    {
+      "director": "Nguyễn Mai Hiền",
+      "actors": 16
+    },
+    {
+      "director": "Phan Gia Nhật Linh",
+      "actors": 16
+    },
+    {
+      "director": "Lê Đỗ Ngọc Linh",
+      "actors": 14
+    }
+  ]
+}

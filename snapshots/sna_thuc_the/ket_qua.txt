@@ -1,0 +1,122 @@
+[Chế độ bỏ bài báo] đã bỏ 2792 node Article/Outlet
+============================================================ 
+0. TỔNG QUAN
+ ============================================================
+Số node: 2055 | Số cạnh (đã bỏ lặp): 3549
+Bậc trung bình: 3.45
+Mật độ: 0.001682
+Node cô lập (không có cạnh): 798
+Số thành phần liên thông: 875 | 3 thành phần lớn nhất: [1033, 17, 8]
+Thành phần liên thông lớn nhất: 1033 node (50.3% mạng)
+Phân bố loại node: {'Person': 1328, 'Film': 628, 'Organization': 99}
+Phân bố quan hệ: {'CO_CAST': 1187, 'DIRECTED_ACTOR': 854, 'ACTED_IN': 849, 'DIRECTED': 486, 'DIRECTOR_WRITER': 111, 'WROTE': 108, 'PRODUCED': 45, 'DIRECTOR_PRODUCER': 36, 'DIRECTOR_CINEMATOGRAPHER': 30, 'SHOT': 29}
+
+============================================================ 
+1. THẾ GIỚI NHỎ (trên thành phần liên thông lớn nhất)
+ ============================================================
+Khoảng cách ngắn nhất trung bình  L = 4.597
+Đường kính (lớn nhất tìm được)      = 15
+Hệ số gom cụm trung bình            C = 0.6727
+Phân bố độ dài đường đi ngắn nhất (tỉ lệ các cặp node):
+   1 bước:   0.6%
+   2 bước:   4.5%
+   3 bước:  16.4%
+   4 bước:  30.8%
+   5 bước:  26.6%
+   6 bước:  12.5%
+   7 bước:   4.4%
+   8 bước:   1.6%
+   9 bước:   0.9%
+   10 bước:   0.8%
+   11 bước:   0.6%
+   12 bước:   0.2%
+   13 bước:   0.0%
+   14 bước:   0.0%
+   15 bước:   0.0%
+Đồ thị ngẫu nhiên cùng cỡ:  L_rand = 3.934,  C_rand = 0.00726
+Chỉ số thế giới nhỏ  sigma = (C/C_rand)/(L/L_rand) = 79.3
+=> KẾT LUẬN: mạng CÓ tính chất thế giới nhỏ (sigma > 1: gom cụm cao hơn hẳn ngẫu nhiên, mà khoảng cách vẫn xấp xỉ ngẫu nhiên).
+(mất 1 giây)
+
+============================================================ 
+2. PAGERANK (damping = 0.85)
+ ============================================================
+Hạng Tên                                     Loại        PageRank    Bậc
+1    Trung Anh                               Person      0.00410     57
+2    Đại tiệc trăng máu 8                    Film        0.00314     11
+3    Mùi ngò gai                             Film        0.00286     12
+4    Tú Vi                                   Person      0.00280     25
+5    Quán Kỳ Nam                             Film        0.00280     7
+6    Cổng mặt trời                           Film        0.00276     10
+7    Việt Anh                                Person      0.00268     39
+8    Chung một dòng sông                     Film        0.00253     6
+9    Siêu lừa gặp siêu lầy                   Film        0.00253     7
+10   Tận hiến                                Film        0.00253     8
+11   Ngày mai bình yên                       Film        0.00252     9
+12   Tử chiến trên không                     Film        0.00245     11
+13   Lửa trắng                               Film        0.00242     9
+14   Ngày xưa có một chuyện tình (phim)      Film        0.00235     9
+15   Kiều (phim)                             Film        0.00232     7
+16   Đèn âm hồn                              Film        0.00219     5
+17   Tôi là ngôi sao                         Film        0.00219     5
+18   Mưa đỏ (phim)                           Film        0.00218     8
+19   Người thổi tù và hàng tổng              Film        0.00213     6
+20   Oanh Kiều                               Person      0.00211     15
+
+============================================================ 
+3a. PHÁT HIỆN CỘNG ĐỒNG (Louvain)
+ ============================================================
+Số cộng đồng: 96 | Modularity Q = 0.7245 (Q > 0.3 là cấu trúc cộng đồng rõ)
+
+Cộng đồng 1: 205 node | loại: {'Person': 125, 'Film': 80}
+   Node tiêu biểu: Trung Anh; Việt Anh; Ngày mai bình yên; Lửa trắng; Không thời gian (phim); Biệt dược đen; Quỳnh búp bê; Phố trong làng
+
+Cộng đồng 2: 103 node | loại: {'Person': 60, 'Film': 43}
+   Node tiêu biểu: Mùi ngò gai; Tú Vi; Cổng mặt trời; Lương Thế Thành; Thúy Diễm; Thành Lộc; Bếp hát; Vợ quan
+
+Cộng đồng 3: 87 node | loại: {'Person': 58, 'Film': 28, 'Organization': 1}
+   Node tiêu biểu: Siêu lừa gặp siêu lầy; Tôi là ngôi sao; Heo 5 móng; Đất rừng phương Nam (phim); Nhà bà Nữ; Tuấn Trần; Mai (phim); Việt Anh
+
+Cộng đồng 4: 71 node | loại: {'Person': 38, 'Film': 33}
+   Node tiêu biểu: Oanh Kiều; Trái tim bất hạnh; Trọng Trinh; Cô Ba Sài Gòn; Nữ bác sĩ; Dòng máu anh hùng; Gọi giấc mơ về; Ngô Thanh Vân
+
+Cộng đồng 5: 67 node | loại: {'Person': 48, 'Film': 19}
+   Node tiêu biểu: Đại tiệc trăng máu 8; Quán Kỳ Nam; Tận hiến; Hẹn em ngày nhật thực; Hương phù sa; Khế ước bán dâu; Đức Khuê; Việt Hương
+
+Cộng đồng 6: 55 node | loại: {'Person': 34, 'Film': 21}
+   Node tiêu biểu: Quang Tuấn; Tro tàn rực rỡ; Dưới đáy hồ; Mắt biếc (phim); Trên cả tình thân; Cám (phim); Trần Nghĩa; Rừng thế mạng
+
+Cộng đồng 7: 54 node | loại: {'Person': 28, 'Film': 26}
+   Node tiêu biểu: Phía bên kia thành phố; Dưới bầu trời xa cách; Món quà của cha; Thanh âm vượt đại dương; Chiều ngang qua phố cũ; Ma làng; Tuấn Tú; Sóng ở đáy sông
+
+Cộng đồng 8: 53 node | loại: {'Person': 34, 'Film': 18, 'Organization': 1}
+   Node tiêu biểu: Người thổi tù và hàng tổng; Huyền sử thiên đô; Trung Dũng; Dưới cờ đại nghĩa; Xin thề anh nói thật; Nữ luật sư; Đất và người; Mùi cỏ cháy
+
+Cộng đồng 9: 51 node | loại: {'Person': 35, 'Film': 16}
+   Node tiêu biểu: Tử chiến trên không; Thanh Sơn; Hoàng hậu cuối cùng (phim); Võ Điền Gia Huy; Cái giá của hạnh phúc; Cây táo nở hoa; Tăng Thanh Hà; Anh Hùng (phim)
+
+Cộng đồng 10: 46 node | loại: {'Person': 25, 'Film': 21}
+   Node tiêu biểu: Hải Âu; Bên kia sông; Đam mê nghiệt ngã (phim truyền hình Việt Nam); Váy hồng tầng 24; Đường đua (phim năm 2013); Nhã Phương; Tuổi thanh xuân; Lục Vân Tiên (phim)
+
+============================================================ 
+3b. HẠT NHÂN MẠNG (k-core)
+ ============================================================
+Số node theo mức k-core: {6: 95, 7: 48, 8: 42, 9: 29, 10: 32, 12: 13} (6 mức cao nhất)
+Hạt nhân = 12-core: 13 node, trong đó mỗi node nối với ít nhất 12 node khác trong hạt nhân
+Node trong hạt nhân (theo PageRank):
+   Mùi ngò gai  [Film]  bậc=12
+   Lương Thế Thành  [Person]  bậc=52
+   Thành Lộc  [Person]  bậc=22
+   Đình Toàn  [Person]  bậc=12
+   Hồng Ánh  [Person]  bậc=54
+   Ngọc Trinh  [Person]  bậc=12
+   Mỹ Uyên  [Person]  bậc=12
+   Minh Hoàng  [Person]  bậc=12
+   Kim Hiền  [Person]  bậc=18
+   Lý Thanh Thảo  [Person]  bậc=15
+   Hòa Hiệp  [Person]  bậc=21
+   Angela Phương Trinh  [Person]  bậc=12
+   Chu Thiện  [Person]  bậc=16
+Hạt nhân thuộc các cộng đồng: {2: 13}
+
+Đã lưu kết quả vào thư mục C:\Users\admin\Downloads\vietnam-film-network-1-of-5\vietnam-film-network\snapshots\sna_thuc_the

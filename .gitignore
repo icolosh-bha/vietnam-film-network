@@ -1,0 +1,67 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+!.env.template
+
+# Python virtual environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# Logs and temporary files
+*.log
+logs/
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Local credentials and private keys
+*.pem
+*.key
+*.p12
+*service-account*.json
+*credentials*.json
+
+# Local databases / runtime stores
+*.sqlite
+*.sqlite3
+*.db
+neo4j/data/
+neo4j/logs/
+neo4j/plugins/
+
+# Archives - keep source datasets in a separately managed location if needed
+# Uncomment if generated ZIP archives should not be versioned:
+# *.zip
+
+# Wikidata raw cache
+data/raw/wikidata/work_scope_cache/
+
+# Newspaper article cache
+data/raw/news_article_cache/
+data/staging/articles/
+
+# Newspaper-first pipeline: private content remains local
+/data/news_v2/private/
+/data/news_v2/**/__pycache__/
+/.legacy_archive/
+/.backup/
+
+# Private newspaper source cache
+data/news_v2/private/
+.env
+.venv/
+.backup/
+
+# Incremental crawl state (local checkpoint)
+data/news_v2/state/

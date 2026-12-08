@@ -1,0 +1,131 @@
+============================================================ 
+0. TỔNG QUAN
+ ============================================================
+Số node: 4759 | Số cạnh (đã bỏ lặp): 15347
+Bậc trung bình: 6.45
+Mật độ: 0.001356
+Node cô lập (không có cạnh): 0
+Số thành phần liên thông: 5 | 3 thành phần lớn nhất: [4721, 16, 13]
+Thành phần liên thông lớn nhất: 4721 node (99.2% mạng)
+Phân bố loại node: {'Person': 3359, 'Film': 837, 'Organization': 563}
+Phân bố quan hệ: {'DIRECTED_ACTOR': 5680, 'ACTED_IN': 4686, 'PRODUCTION_COMPANY': 1169, 'DIRECTED': 1027, 'WROTE': 994, 'BROADCAST': 561, 'PRODUCED': 538, 'SHOT': 493, 'COMPOSED': 412, 'EDITED': 408}
+
+============================================================ 
+1. THẾ GIỚI NHỎ (trên thành phần liên thông lớn nhất)
+ ============================================================
+Khoảng cách ngắn nhất trung bình  L = 4.710
+Đường kính (lớn nhất tìm được)      = 13
+Hệ số gom cụm trung bình            C = 0.2413
+Phân bố độ dài đường đi ngắn nhất (tỉ lệ các cặp node):
+   1 bước:   0.1%
+   2 bước:   1.9%
+   3 bước:  10.8%
+   4 bước:  32.4%
+   5 bước:  30.2%
+   6 bước:  20.3%
+   7 bước:   2.8%
+   8 bước:   0.8%
+   9 bước:   0.2%
+   10 bước:   0.2%
+   11 bước:   0.1%
+   12 bước:   0.0%
+   13 bước:   0.0%
+Đồ thị ngẫu nhiên cùng cỡ:  L_rand = 4.733,  C_rand = 0.00125
+Chỉ số thế giới nhỏ  sigma = (C/C_rand)/(L/L_rand) = 193.7
+=> KẾT LUẬN: mạng CÓ tính chất thế giới nhỏ (sigma > 1: gom cụm cao hơn hẳn ngẫu nhiên, mà khoảng cách vẫn xấp xỉ ngẫu nhiên).
+(mất 28 giây)
+
+============================================================ 
+2. PAGERANK (damping = 0.85)
+ ============================================================
+Hạng Tên                                     Loại        PageRank    Bậc
+1    Love in Vietnam                         Film        0.00239     24
+2    Gia đình phép thuật                     Film        0.00200     29
+3    Cu li không bao giờ khóc                Film        0.00194     24
+4    Bụi đời chợ quê                         Film        0.00188     22
+5    Mùi phở                                 Film        0.00182     29
+6    Ai là triệu phú                         Film        0.00176     18
+7    Mùa len trâu                            Film        0.00168     19
+8    Người tình (phim 1992)                  Film        0.00164     15
+9    Cảm ơn người đã thức cùng tôi           Film        0.00162     19
+10   Đại tiệc trăng máu 8                    Film        0.00160     31
+11   Heo 5 móng                              Film        0.00160     22
+12   Tử chiến trên không                     Film        0.00156     29
+13   Mang mẹ đi bỏ                           Film        0.00155     23
+14   Ma da                                   Film        0.00155     22
+15   Bên trong vỏ kén vàng                   Film        0.00154     15
+16   Hoàng tử quỷ                            Film        0.00153     28
+17   Bi, đừng sợ!                            Film        0.00153     20
+18   Tiệm ăn của quỷ                         Film        0.00148     22
+19   Em là của em                            Film        0.00147     21
+20   Lửa Phật                                Film        0.00145     22
+
+============================================================ 
+3a. PHÁT HIỆN CỘNG ĐỒNG (Louvain)
+ ============================================================
+Số cộng đồng: 26 | Modularity Q = 0.6113 (Q > 0.3 là cấu trúc cộng đồng rõ)
+
+Cộng đồng 1: 823 node | loại: {'Person': 598, 'Film': 184, 'Organization': 41}
+   Node tiêu biểu: Gặp nhau cuối năm 2023; Gặp nhau cuối năm 2025; Gặp nhau cuối năm 2024; Món quà của cha; Thanh âm vượt đại dương; Khi đàn chim trở về; Tình xa; Có anh, nơi ấy bình yên
+
+Cộng đồng 2: 769 node | loại: {'Person': 543, 'Organization': 126, 'Film': 100}
+   Node tiêu biểu: Mùi phở; Đại tiệc trăng máu 8; Tử chiến trên không; Mang mẹ đi bỏ; Ma da; Tiệm ăn của quỷ; Lửa Phật; Thỏ ơi!!
+
+Cộng đồng 3: 643 node | loại: {'Person': 446, 'Film': 138, 'Organization': 59}
+   Node tiêu biểu: Gia đình phép thuật; Duyên (phim truyền hình); Ngũ hợi tấn hỷ; Mùi ngò gai; Trước lúc bình minh (THVL); Mặt trời lạnh; Phù sa (phim); Lụa (phim)
+
+Cộng đồng 4: 604 node | loại: {'Person': 426, 'Film': 119, 'Organization': 59}
+   Node tiêu biểu: Đi giữa trời rực rỡ; Nước mắt người cha; Tọa độ chết (phim); Hoang tưởng (phim); Mùa ổi; Tây Sơn hào kiệt; Tâm hồn mẹ; Trên cổng trời không có hoa anh túc
+
+Cộng đồng 5: 439 node | loại: {'Person': 291, 'Film': 98, 'Organization': 50}
+   Node tiêu biểu: Những chiếc lá thời gian; Ký sự Hỏa xa – Hành trình xuyên lục địa; Đất phương Nam; Trả giá (phim truyền hình năm 2014); Cây Huê xà; Vĩnh biệt mùa hè; Ngõ vắng; Nàng Hương (phim truyền hình)
+
+Cộng đồng 6: 202 node | loại: {'Person': 157, 'Film': 23, 'Organization': 22}
+   Node tiêu biểu: Bụi đời chợ quê; Heo 5 móng; Hoàng tử quỷ; Em là của em; Dưới đáy hồ; Vượt qua bến Thượng Hải; Con mắt bão; Quán Kỳ Nam
+
+Cộng đồng 7: 201 node | loại: {'Person': 136, 'Organization': 37, 'Film': 28}
+   Node tiêu biểu: Tôi thấy hoa vàng trên cỏ xanh (phim); Cho một tình yêu; Trại hoa đỏ; Vũ khúc con cò; Ba mùa; Chuyện tình xa xứ; Chị chị em em 2; Quả tim máu
+
+Cộng đồng 8: 118 node | loại: {'Person': 93, 'Film': 14, 'Organization': 11}
+   Node tiêu biểu: Cảm ơn người đã thức cùng tôi; Tiệm bánh Hoàng tử bé; Tiệm bánh Hoàng tử bé 2; Những đứa con biệt động Sài Gòn; Tận hiến; Tu hú lạc bầy; Tuổi thanh xuân; Gia đình số đỏ
+
+Cộng đồng 9: 115 node | loại: {'Person': 74, 'Organization': 28, 'Film': 13}
+   Node tiêu biểu: Bi, đừng sợ!; Thạch Thảo (phim); Mười (phim); Ròm; Lời nguyền huyết ngải; Tro tàn rực rỡ; Virus cuồng loạn; Chơi vơi
+
+Cộng đồng 10: 109 node | loại: {'Person': 82, 'Film': 15, 'Organization': 12}
+   Node tiêu biểu: Vùng ven một thời con gái; Tình yêu vô hình; Sống mãi với thủ đô (phim); Vũ điệu đam mê; Bóng ma học đường; Gia sư nữ quái; Con đường sáng (phim truyền hình); Họ mãi là đồng đội
+
+============================================================ 
+3b. HẠT NHÂN MẠNG (k-core)
+ ============================================================
+Số node theo mức k-core: {4: 405, 5: 337, 6: 435, 7: 620, 8: 104, 9: 75} (6 mức cao nhất)
+Hạt nhân = 9-core: 75 node, trong đó mỗi node nối với ít nhất 9 node khác trong hạt nhân
+Node trong hạt nhân (theo PageRank):
+   Có anh, nơi ấy bình yên  [Film]  bậc=29
+   Chồng cũ, vợ cũ, người yêu cũ  [Film]  bậc=20
+   Biệt dược đen  [Film]  bậc=25
+   Không thời gian (phim)  [Film]  bậc=25
+   Anh có phải đàn ông không?  [Film]  bậc=22
+   Dưới bầu trời xa cách  [Film]  bậc=16
+   Quỳnh búp bê  [Film]  bậc=19
+   11 tháng 5 ngày  [Film]  bậc=18
+   Cả một đời ân oán  [Film]  bậc=24
+   Người phán xử (phim truyền hình Việt Nam)  [Film]  bậc=21
+   Những cô gái trong thành phố  [Film]  bậc=13
+   Thương ngày nắng về  [Film]  bậc=21
+   Lằn ranh  [Film]  bậc=25
+   Cách em 1 milimet  [Film]  bậc=19
+   Những ngày không quên  [Film]  bậc=24
+   Mê cung (phim)  [Film]  bậc=16
+   Gia đình mình vui bất thình lình  [Film]  bậc=17
+   Hướng dương ngược nắng  [Film]  bậc=14
+   Yêu hơn cả bầu trời  [Film]  bậc=13
+   Sinh tử  [Film]  bậc=16
+   Ngược chiều nước mắt  [Film]  bậc=14
+   Những nhân viên gương mẫu  [Film]  bậc=13
+   Nàng dâu order  [Film]  bậc=12
+   Doãn Quốc Đam  [Person]  bậc=44
+   Bùi Bài Bình  [Person]  bậc=29
+Hạt nhân thuộc các cộng đồng: {1: 75}
+
+Đã lưu kết quả vào thư mục C:\Users\admin\Downloads\vietnam-film-network-1-of-5\vietnam-film-network\snapshots\sna_output
