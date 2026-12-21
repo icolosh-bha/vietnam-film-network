@@ -65,3 +65,10 @@ data/news_v2/private/
 
 # Incremental crawl state (local checkpoint)
 data/news_v2/state/
+
+# Local crawl caches and workstation inventories
+/snapshots/neo4j-wsl2-*/data/cache/
+/code_inventory.csv
+/file_inventory.csv
+/folder_structure.txt
+/snapshots/neo4j-wsl2-1/edges.csv

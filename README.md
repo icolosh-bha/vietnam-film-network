@@ -4,27 +4,104 @@
 
 Dự án phục vụ học phần **Phân tích phương tiện mạng xã hội (Social Media Analytics / Social Network Analysis)**. Hệ thống thu thập bài báo từ RSS và các trang lưu trữ của cơ quan báo chí, trích xuất quan hệ giữa nhân vật, tác phẩm và tổ chức, kiểm tra bằng chứng tự động, khử trùng lặp và nhập dữ liệu vào một đồ thị Neo4j.
 
+## Kết quả thu thập và xây dựng mạng
+
+**Mạng nghề nghiệp kết hợp báo chí và Wikipedia có 4.759 nút, 17.834 cạnh phân biệt và 21 loại quan hệ.** Mạng gồm 3.359 người, 837 phim và 563 tổ chức. Cả ba chỉ số quy mô đều vượt mốc 110% yêu cầu tối thiểu. Độ chính xác của mạng kết hợp vẫn cần được đánh giá độc lập.
+
+| Chỉ số | Tối thiểu | Mục tiêu 110% | Mạng nghề nghiệp kết hợp |
+| --- | ---: | ---: | ---: |
+| Nút | 2.000 | 2.200 | **4.759** |
+| Cạnh | 5.000 | 5.500 | **17.834** |
+| Loại quan hệ | 10 | 11 | **21** |
+
+### Từ nguồn thu thập đến đồ thị
+
+| Giai đoạn | Số lượng | Cách tính |
+| --- | ---: | --- |
+| Bài báo đầu vào | 3.359 | 3.293 URL trong `news.jsonl` và 66 URL trong `newsroom.jsonl`, tất cả đều khác nhau |
+| Bài báo có mặt trên đồ thị | 2.782 | 82,8% số URL đầu vào có nút bài báo sau khi lọc trùng nội dung và đối sánh phim |
+| Bài báo làm nguồn cho quan hệ nghề nghiệp | 888 | Đếm URL phân biệt trên 3.741 cạnh nghề nghiệp của lớp báo chí |
+| Nguồn Wikipedia | 837 | Đếm URL phân biệt trên 16.463 cạnh của lớp Wikipedia |
+
+[Thư mục dữ liệu đầu vào](snapshots/neo4j-wsl2-1/data/) · [Mã trích xuất](snapshots/neo4j-wsl2-1/press_graph/extract.py) · [Bảng cạnh báo chí](snapshots/edges.csv)
+
+### Phân bố 2.782 bài theo 10 nguồn báo
+
+| Nguồn | Số bài | Nguồn | Số bài |
+| --- | ---: | --- | ---: |
+| VTV | 567 | VietNamNet | 222 |
+| Tuổi Trẻ | 561 | Thể thao & Văn hóa | 163 |
+| VnExpress | 536 | VOV | 142 |
+| Thanh Niên | 319 | Pháp Luật TP.HCM | 22 |
+| Người Lao Động | 238 | Dân trí | 12 |
+
+Mỗi cạnh `PUBLISHED` nối một tòa soạn với một bài báo. Ba nguồn VTV, Tuổi Trẻ và VnExpress đóng góp 1.664 bài, chiếm 59,8% số bài trên đồ thị.
+
+### Quy mô theo phạm vi phân tích
+
+| Phạm vi | Nút | Cạnh | Loại quan hệ |
+| --- | ---: | ---: | ---: |
+| Báo chí, gồm bài báo và tòa soạn (dữ liệu mặc định của Streamlit) | 4.847 | 21.596 | 24 |
+| Báo chí, chỉ giữ các nút tham gia quan hệ nghề nghiệp | 1.257 | 3.741 | 14 |
+| Wikipedia | 4.759 | 16.463 | 16 |
+| Báo chí và Wikipedia, gồm cả nguồn và cạnh lặp giữa hai lớp | 7.551 | 38.059 | 31 |
+| **Mạng nghề nghiệp kết hợp sau khử trùng** | **4.759** | **17.834** | **21** |
+
+Trong bản CSV báo chí, 4.847 nút gồm 1.328 người, 628 phim, 99 tổ chức, 2.782 bài báo và 10 tòa soạn. Khi phân tích cộng tác, nhóm chỉ giữ các cạnh giữa người, phim và tổ chức. Hai lớp có tổng cộng 20.204 cạnh nghề nghiệp. Sau khi gộp 2.370 cạnh trùng theo bộ khóa `(src, relation, dst, film)`, còn 17.834 cạnh. Hai người hợp tác trong hai phim khác nhau vẫn được tính riêng cho từng phim.
+
+[Danh sách nút báo chí](snapshots/nodes.csv) · [Thống kê báo chí](snapshots/neo4j-wsl2-1/press_graph/verified.json) · [Thống kê kết hợp](snapshots/neo4j-wsl2-1/press_graph/combined.json)
+
+### 14 loại quan hệ nghề nghiệp từ báo chí
+
+| Quan hệ | Cạnh | Quan hệ | Cạnh |
+| --- | ---: | --- | ---: |
+| Cùng tham gia phim (`CO_CAST`) | 1.187 | Đạo diễn và quay phim (`DIRECTOR_CINEMATOGRAPHER`) | 30 |
+| Đạo diễn và diễn viên (`DIRECTED_ACTOR`) | 854 | Quay phim (`SHOT`) | 29 |
+| Tham gia diễn xuất (`ACTED_IN`) | 849 | Phát hành (`DISTRIBUTED`) | 3 |
+| Đạo diễn phim (`DIRECTED`) | 486 | Đóng cặp (`SCREEN_PARTNER`) | 1 |
+| Đạo diễn và biên kịch (`DIRECTOR_WRITER`) | 111 | Dựng phim (`EDITED`) | 1 |
+| Viết kịch bản (`WROTE`) | 108 | Sáng tác nhạc (`COMPOSED`) | 1 |
+| Sản xuất (`PRODUCED`) | 45 | Đạo diễn và nhà sản xuất (`DIRECTOR_PRODUCER`) | 36 |
+
+### Độ chính xác trên mẫu báo chí
+
+| Nhóm cạnh | Khớp bằng chứng | Tỷ lệ |
+| --- | ---: | ---: |
+| Xuất bản, nhắc đến thực thể và xác định vai trò | 77/79 | 97,5% |
+| Quan hệ nghề nghiệp | 18/21 | 85,7% |
+| **Toàn mẫu** | **95/100** | **95,0%** |
+
+Trợ lý đã đối chiếu 100 cạnh báo chí được lấy ngẫu nhiên với hạt giống `217`. Khoảng tin cậy Wilson 95% của tỷ lệ khớp toàn mẫu là 88,8–97,8%. Riêng nhóm nghề nghiệp có 3/21 cạnh chưa đạt. Mẫu này chưa có người gán nhãn độc lập và chỉ bao phủ lớp báo chí, nên chưa đủ căn cứ xác nhận độ chính xác trên 90% cho mạng nghề nghiệp kết hợp.
+
+[Bảng kiểm định từng cạnh](snapshots/audit_news.csv) · [Phương pháp kiểm định](snapshots/neo4j-wsl2-1/press_graph/quality.json)
+
 ## Chạy bản dữ liệu có sẵn trên WSL2
 
-Bản dữ liệu trong `snapshots/neo4j-wsl2/` giúp khảo sát quan hệ giữa đạo diễn, diễn viên, đoàn phim và tác phẩm ngay trong Neo4j. Bản này khai thác 2.782 bài của 10 đầu báo, dùng danh mục phim và tên từ Wikipedia để nhận diện thực thể. Pipeline News V3 và RSS V4 ở thư mục gốc có quy trình thu thập và số liệu riêng.
+Bản dữ liệu trong `snapshots/neo4j-wsl2-1/` giúp khảo sát quan hệ giữa đạo diễn, diễn viên, đoàn phim và tác phẩm ngay trong Neo4j. Bản này khai thác 2.782 bài của 10 đầu báo, dùng danh mục phim và tên từ Wikipedia để nhận diện thực thể. Pipeline News V3 và RSS V4 ở thư mục gốc có quy trình thu thập và số liệu riêng.
 
-Trong Ubuntu WSL2, cần Git, Python 3 có mô-đun `venv` và Docker có Compose v2. Nếu sử dụng Docker Desktop trên Windows, bật WSL integration cho Ubuntu. Chạy:
+Trong Ubuntu WSL2, cần Git, Python 3 có mô-đun `venv` và Docker có Compose v2. Nếu sử dụng Docker Desktop trên Windows, bật WSL integration cho Ubuntu. Lệnh `cp -n` đặt hai bảng CSV báo chí vào thư mục `press_graph/` mà trình nhập sử dụng và giữ lại các tệp đã có.
 
 ```bash
-git clone https://github.com/lxndc/vietnam-film-network.git
-cd vietnam-film-network/snapshots/neo4j-wsl2
+git clone https://github.com/icolosh-bha/vietnam-film-network.git
+cd vietnam-film-network/snapshots/neo4j-wsl2-1
+cp -n ../nodes.csv ../edges.csv press_graph/
 bash wsl-import.sh --with-wiki
 ```
 
 Nhập mật khẩu Neo4j khi script yêu cầu, sau đó mở <http://localhost:7474> và đăng nhập bằng tài khoản `neo4j`. Để chỉ nạp lớp báo chí vào một cơ sở dữ liệu mới, dùng `bash wsl-import.sh`.
 
-| Phạm vi đo | Nút | Cạnh | Loại quan hệ |
-| --- | ---: | ---: | ---: |
-| Lớp báo chí, gồm cả bài và tòa soạn | 4.847 | 21.596 | 24 |
-| Quan hệ nghề nghiệp trong lớp báo chí | 1.257 | 3.741 | 14 |
-| Đồ thị kết hợp với Wikipedia | 7.551 | 38.059 | 31 |
+Sau khi nạp cả hai lớp vào cơ sở dữ liệu mới, bước kiểm tra cuối in ra `4847 21596 24` vì `verify.py` chỉ kiểm tra lớp báo chí. Để kiểm tra quy mô toàn mạng, chạy hai truy vấn sau trong Neo4j Browser, mỗi lần một truy vấn.
 
-Trong đồ thị kết hợp, khi chỉ giữ người, tổ chức, tác phẩm và khử trùng cạnh theo hai đầu, loại quan hệ và phim, còn **4.759 nút và 17.834 quan hệ nghề nghiệp**. Trên mẫu ngẫu nhiên 100 cạnh báo chí, trợ lý đối chiếu được 95 cạnh khớp bằng chứng. Khoảng Wilson 95% là 88,8–97,8%. Mẫu này chưa được người gán nhãn độc lập kiểm tra.
+```cypher
+MATCH (n:FilmEntity)
+RETURN count(n) AS so_nut
+```
+
+```cypher
+MATCH (:FilmEntity)-[r]->(:FilmEntity)
+WHERE r.layer IN ['press', 'wiki']
+RETURN count(r) AS so_canh, count(DISTINCT type(r)) AS so_loai_quan_he
+```
 
 Để tìm phim và câu báo làm căn cứ cho một lần hợp tác, chạy trong Neo4j Browser:
 
@@ -35,11 +112,38 @@ RETURN d.name AS dao_dien, a.name AS dien_vien,
 LIMIT 20
 ```
 
-[Hướng dẫn nạp CSV và khôi phục dump](snapshots/neo4j-wsl2/WSL2.md) · [Báo cáo 11 trang](snapshots/neo4j-wsl2/press_graph/Bao-cao-bao-chi.pdf) · [Bảng kiểm định từng cạnh](snapshots/neo4j-wsl2/press_graph/audit_news.csv)
+[Hướng dẫn nạp CSV và khôi phục dump](snapshots/neo4j-wsl2-1/WSL2.md) · [Báo cáo 11 trang](snapshots/neo4j-wsl2-1/press_graph/Bao-cao-bao-chi.pdf) · [Bảng kiểm định từng cạnh](snapshots/audit_news.csv)
+
+## Một cạnh trong mạng có ý nghĩa gì?
+
+Trong dữ liệu mẫu, cạnh `Anthony Võ → DIRECTED_ACTOR → Anh Tài` gắn với phim *Huyền sử vua Đinh*. Mỗi dòng trong bảng cạnh có các trường `src`, `relation`, `dst`, cùng các trường ngữ cảnh như `film`, `url` và `evidence` để lần về câu báo gốc. Khi phân tích cộng tác, có thể chọn các quan hệ như `DIRECTED_ACTOR` (đạo diễn làm việc với diễn viên), `CO_CAST` (cùng tham gia dàn diễn viên) hoặc `PRODUCED` (sản xuất phim). Các cạnh như `MENTIONS_PERSON` cho biết một bài báo nhắc đến ai.
+
+## Chạy thử với Streamlit
+
+Từ terminal Linux, macOS hoặc WSL, chạy các lệnh sau để mở ứng dụng với hai tệp CSV đi kèm. Chế độ này chạy ngay cả khi máy chưa cài Neo4j.
+
+```bash
+git clone https://github.com/icolosh-bha/vietnam-film-network.git
+cd vietnam-film-network
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install streamlit pandas networkx plotly pyvis
+cd snapshots
+python -m streamlit run app.py
+```
+
+Mở địa chỉ Streamlit hiển thị trong terminal. Tab **Tổng quan** cho biết thành phần mạng, **Node quan trọng** dùng để xem thứ hạng các nút và **Đồ thị** dùng để khám phá các kết nối.
+
+| Bạn muốn làm gì? | Bắt đầu từ đâu? |
+| --- | --- |
+| Thu thập bài báo mới qua RSS và trích xuất quan hệ | [Pipeline báo chí](news_pipeline/) và hướng dẫn bên dưới |
+| Phân tích cấu trúc mạng trên dữ liệu CSV | [Mã phân tích](snapshots/sna.py) · [Kết quả đã xuất](snapshots/sna_output/) |
+| Khảo sát đồ thị trong Neo4j | [Hướng dẫn WSL2, phần khôi phục dump](snapshots/neo4j-wsl2-1/WSL2.md) · [Bản dump](snapshots/neo4j-wsl2-1/press_graph/neo4j.dump) |
+| Xem cách nhóm xây dựng và đánh giá lớp báo chí | [Báo cáo PDF](snapshots/neo4j-wsl2-1/press_graph/Bao-cao-bao-chi.pdf) |
 
 ## Pipeline thu thập News V3 và RSS V4
 
-> **Trạng thái:** Đang phát triển và mở rộng dữ liệu (News V3 + RSS V4). Pipeline tự động hoạt động được; các chỉ tiêu nghiệm thu **chưa được chứng minh là đã đạt**. Kết quả kiểm tra tự động không phải phép đo Precision độc lập.
+> Các mục dưới đây mô tả quy trình thử nghiệm thu thập báo chí ở thư mục gốc. Số liệu của từng lần chạy được theo dõi riêng với bộ dữ liệu trong `snapshots/`.
 
 ## 1. Mục tiêu và phạm vi
 
@@ -52,11 +156,9 @@ LIMIT 20
 | Loại quan hệ có dữ liệu thực tế | ≥ 11 |
 | Edge Precision | > 90% khi được đánh giá bằng tập tham chiếu độc lập |
 
-Các mốc trên là **mục tiêu**, không phải kết quả đã đạt. Dữ liệu Wiki/Wikidata cũ được cách ly và **không được sử dụng làm nguồn đầu vào** cho pipeline báo chí hiện tại.
+Quy trình News V3 và RSS V4 chỉ sử dụng nguồn báo chí.
 
-### Kết quả gần nhất đã quan sát
-
-*Snapshot trước khi chạy mở rộng RSS V4, dựa trên kết quả thực nghiệm tại máy phát triển:*
+### Lần chạy thử trước khi mở rộng RSS V4
 
 | Chỉ số | Giá trị |
 | --- | ---: |
@@ -67,7 +169,7 @@ Các mốc trên là **mục tiêu**, không phải kết quả đã đạt. D�
 | Cạnh có trong Neo4j | 6 |
 | Loại quan hệ có trong Neo4j | 1 (`DIRECTED`) |
 
-Đây là số liệu lịch sử, **không tự cập nhật** theo mỗi lần chạy. Số liệu mới nhất nằm trong `reports/news_v2/` và được lấy bằng các lệnh ở phần **Kiểm tra kết quả**.
+Bảng trên ghi lại lần thử tại máy phát triển. Các báo cáo của bước sàng lọc tự động và nạp thử Neo4j nằm trong [reports/news_v2](reports/news_v2/).
 
 ## 2. Kiến trúc xử lý
 
@@ -322,7 +424,7 @@ Nếu Neo4j báo uniqueness constraint khi import, kiểm tra `news_pipeline/uni
 
 ## 10. Repository và cách đóng góp
 
-Repository: **[lxndc/vietnam-film-network](https://github.com/lxndc/vietnam-film-network)**.
+Repository: **[icolosh-bha/vietnam-film-network](https://github.com/icolosh-bha/vietnam-film-network)**.
 
 Chỉ đưa lên GitHub mã nguồn, cấu hình không chứa bí mật, kiểm thử, tài liệu và báo cáo tổng hợp phù hợp. Không commit `.env`, `.venv`, `.backup`, tệp văn bản báo chí đầy đủ, dữ liệu bí mật hoặc log chứa thông tin nhạy cảm.
 
